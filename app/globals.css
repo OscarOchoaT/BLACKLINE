@@ -295,7 +295,14 @@ a.eyebrow::after{display:none}
 .splash-word{width:min(420px,76vw)}
 .splash-group{width:min(116px,22vw);opacity:.85}
 .splash-line{top:var(--floor);height:1px;background:linear-gradient(90deg,transparent,#fff 25%,#fff 75%,transparent);animation:splash-fade .4s 3.45s forwards}
-.splash .splash-car{z-index:2;left:var(--x);width:var(--cw);top:calc(var(--floor) - var(--cw) * .2625);fill:#000;overflow:visible;filter:blur(1.4px)}
+.splash .splash-car{z-index:2;left:var(--x);width:var(--cw);top:calc(var(--floor) - var(--cw) * .2778);fill:#000;overflow:visible;filter:blur(.7px)}
+.splash-car .glass{fill:none;stroke:rgba(170,192,235,.2);stroke-width:1.5}
+.splash-car .rim{fill:none;stroke:rgba(170,192,235,.45);stroke-width:2.5}
+.splash-car .spoke{stroke:rgba(170,192,235,.4);stroke-width:6;stroke-linecap:round}
+.splash-car .hub{fill:#000;stroke:rgba(170,192,235,.5);stroke-width:2}
+/* giran al mismo ritmo que avanza el carro */
+.splash-car .wheel{transform-box:fill-box;transform-origin:center;animation:splash-spin 2.5s .3s cubic-bezier(.34,.14,.66,.86) both}
+@keyframes splash-spin{to{rotate:2880deg}}
 @keyframes splash-drive{from{--x:calc(var(--cw) * -1)}to{--x:100vw}}
 @keyframes splash-in{from{opacity:0}}
 @keyframes splash-fade{to{opacity:0}}
