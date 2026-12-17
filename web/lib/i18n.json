@@ -1,0 +1,989 @@
+{
+ "meta.title": [
+  "Black Line Group | Transporte ejecutivo y privado en Bogotá",
+  "Black Line Group | Executive chauffeur service in Bogotá",
+  "Black Line Group | Transporte executivo e privado em Bogotá",
+  "Black Line Group | Chauffeur privé et transport d’affaires à Bogotá",
+  "Black Line Group | 波哥大高端商务专车服务"
+ ],
+ "nav.services": [
+  "Servicios",
+  "Services",
+  "Serviços",
+  "Services",
+  "服务"
+ ],
+ "nav.fleet": [
+  "Flota",
+  "Fleet",
+  "Frota",
+  "Flotte",
+  "车队"
+ ],
+ "nav.armored": [
+  "Blindaje",
+  "Armored",
+  "Blindagem",
+  "Blindage",
+  "防弹车辆"
+ ],
+ "nav.corp": [
+  "Empresas",
+  "Corporate",
+  "Empresas",
+  "Entreprises",
+  "企业客户"
+ ],
+ "nav.contact": [
+  "Contacto",
+  "Contact",
+  "Contato",
+  "Contact",
+  "联系我们"
+ ],
+ "cta.quote": [
+  "Cotizar",
+  "Get a quote",
+  "Cotar",
+  "Devis",
+  "询价"
+ ],
+ "cta.request": [
+  "Solicitar cotización",
+  "Request a quote",
+  "Solicitar cotação",
+  "Demander un devis",
+  "获取报价"
+ ],
+ "cta.fleet": [
+  "Ver la flota",
+  "View the fleet",
+  "Ver a frota",
+  "Voir la flotte",
+  "查看车队"
+ ],
+ "cta.continue": [
+  "Continuar",
+  "Continue",
+  "Continuar",
+  "Continuer",
+  "继续"
+ ],
+ "hero.eyebrow": [
+  "Bogotá · Colombia",
+  "Bogotá · Colombia",
+  "Bogotá · Colômbia",
+  "Bogotá · Colombie",
+  "哥伦比亚 · 波哥大"
+ ],
+ "hero.title": [
+  "Movilidad privada.<br>Discreción absoluta.",
+  "Private mobility.<br>Absolute discretion.",
+  "Mobilidade privada.<br>Discrição absoluta.",
+  "Mobilité privée.<br>Discrétion absolue.",
+  "私享出行<br>绝对私密"
+ ],
+ "hero.lead": [
+  "Transporte ejecutivo, corporativo y privado con conductor profesional. Vehículos blindados y sin blindaje para quienes no dejan nada al azar.",
+  "Executive, corporate and private transport with a professional chauffeur. Armored and non-armored vehicles for those who leave nothing to chance.",
+  "Transporte executivo, corporativo e privado com motorista profissional. Veículos blindados e sem blindagem para quem não deixa nada ao acaso.",
+  "Transport d’affaires et privé avec chauffeur professionnel. Véhicules blindés et non blindés pour ceux qui ne laissent rien au hasard.",
+  "配备专业司机的商务、企业及私人出行服务。提供防弹与非防弹车辆，为注重每一个细节的您而备。"
+ ],
+ "f.service": [
+  "Servicio",
+  "Service",
+  "Serviço",
+  "Service",
+  "服务类型"
+ ],
+ "f.date": [
+  "Fecha",
+  "Date",
+  "Data",
+  "Date",
+  "日期"
+ ],
+ "f.time": [
+  "Hora",
+  "Time",
+  "Horário",
+  "Heure",
+  "时间"
+ ],
+ "f.pickup": [
+  "Punto de recogida",
+  "Pick-up location",
+  "Local de embarque",
+  "Lieu de prise en charge",
+  "上车地点"
+ ],
+ "f.pickup.ph": [
+  "Aeropuerto, hotel, dirección",
+  "Airport, hotel, address",
+  "Aeroporto, hotel, endereço",
+  "Aéroport, hôtel, adresse",
+  "机场、酒店或地址"
+ ],
+ "f.drop": [
+  "Destino",
+  "Drop-off",
+  "Destino",
+  "Destination",
+  "目的地"
+ ],
+ "f.name": [
+  "Nombre",
+  "Name",
+  "Nome",
+  "Nom",
+  "姓名"
+ ],
+ "f.company": [
+  "Empresa (opcional)",
+  "Company (optional)",
+  "Empresa (opcional)",
+  "Société (facultatif)",
+  "公司（选填）"
+ ],
+ "f.vehicle": [
+  "Vehículo",
+  "Vehicle",
+  "Veículo",
+  "Véhicule",
+  "车型"
+ ],
+ "f.advise": [
+  "Quiero recomendación",
+  "Please advise",
+  "Quero uma recomendação",
+  "À me conseiller",
+  "请为我推荐"
+ ],
+ "f.pax": [
+  "Pasajeros",
+  "Passengers",
+  "Passageiros",
+  "Passagers",
+  "乘客人数"
+ ],
+ "f.armored": [
+  "Requiero blindaje",
+  "I need an armored vehicle",
+  "Preciso de blindagem",
+  "Véhicule blindé requis",
+  "需要防弹车"
+ ],
+ "f.notes": [
+  "Detalles adicionales",
+  "Additional details",
+  "Detalhes adicionais",
+  "Précisions",
+  "其他需求"
+ ],
+ "f.consent": [
+  "Autorizo el uso de estos datos únicamente para atender mi solicitud.",
+  "I authorise the use of this data solely to handle my request.",
+  "Autorizo o uso destes dados apenas para atender minha solicitação.",
+  "J’autorise l’utilisation de ces données uniquement pour traiter ma demande.",
+  "我同意仅为处理本次请求而使用上述信息。"
+ ],
+ "f.send": [
+  "Enviar por WhatsApp",
+  "Send via WhatsApp",
+  "Enviar pelo WhatsApp",
+  "Envoyer via WhatsApp",
+  "通过 WhatsApp 发送"
+ ],
+ "yes": [
+  "Sí",
+  "Yes",
+  "Sim",
+  "Oui",
+  "是"
+ ],
+ "wa.hello": [
+  "Hola Black Line Group, quiero solicitar una cotización.",
+  "Hello Black Line Group, I would like to request a quote.",
+  "Olá Black Line Group, gostaria de solicitar uma cotação.",
+  "Bonjour Black Line Group, je souhaite demander un devis.",
+  "您好 Black Line Group，我想获取报价。"
+ ],
+ "intro.big": [
+  "Cada trayecto se planea, se confirma y se ejecuta con la precisión que exige una agenda importante.",
+  "Every journey is planned, confirmed and carried out with the precision an important schedule demands.",
+  "Cada trajeto é planejado, confirmado e executado com a precisão que uma agenda importante exige.",
+  "Chaque trajet est préparé, confirmé et exécuté avec la précision qu’exige un agenda important.",
+  "每一段行程都经过周密规划与确认，以重要日程所需的精准度执行。"
+ ],
+ "intro.a": [
+  "Black Line Group presta soluciones de transporte para ejecutivos, delegaciones, hoteles, agencias, operadores internacionales, artistas y clientes privados.",
+  "Black Line Group provides transport solutions for executives, delegations, hotels, agencies, international operators, artists and private clients.",
+  "A Black Line Group oferece soluções de transporte para executivos, delegações, hotéis, agências, operadores internacionais, artistas e clientes particulares.",
+  "Black Line Group propose des solutions de transport aux dirigeants, délégations, hôtels, agences, voyagistes internationaux, artistes et particuliers.",
+  "Black Line Group 为企业高管、代表团、酒店、旅行社、国际运营商、艺人及私人客户提供出行解决方案。"
+ ],
+ "intro.b": [
+  "Un solo equipo coordina vehículo, conductor e itinerario, para que usted solo tenga que ocuparse de llegar.",
+  "One team coordinates vehicle, chauffeur and itinerary, so all you need to do is arrive.",
+  "Uma única equipe coordena veículo, motorista e itinerário, para que você só se preocupe em chegar.",
+  "Une seule équipe coordonne véhicule, chauffeur et itinéraire : il ne vous reste qu’à arriver.",
+  "车辆、司机与行程由同一团队统筹，您只需安心抵达。"
+ ],
+ "srv.title": [
+  "Soluciones para cada agenda",
+  "Solutions for every schedule",
+  "Soluções para cada agenda",
+  "Des solutions pour chaque agenda",
+  "满足各类日程的方案"
+ ],
+ "s1.t": [
+  "Traslados de aeropuerto",
+  "Airport transfers",
+  "Traslados de aeroporto",
+  "Transferts aéroport",
+  "机场接送"
+ ],
+ "s1.d": [
+  "Recepción en El Dorado y otros aeropuertos, con seguimiento de su vuelo y asistencia con el equipaje.",
+  "Meet and greet at El Dorado and other airports, with flight tracking and luggage assistance.",
+  "Recepção no El Dorado e em outros aeroportos, com acompanhamento do voo e auxílio com a bagagem.",
+  "Accueil à El Dorado et dans d’autres aéroports, avec suivi du vol et aide aux bagages.",
+  "在埃尔多拉多及其他机场接机，跟踪航班动态并协助搬运行李。"
+ ],
+ "s2.t": [
+  "Disposición por horas o días",
+  "Hourly and daily hire",
+  "Disposição por horas ou dias",
+  "Mise à disposition",
+  "按时或按日包车"
+ ],
+ "s2.d": [
+  "Vehículo y conductor a su disposición para reuniones, visitas y agendas cambiantes.",
+  "Vehicle and chauffeur at your disposal for meetings, visits and changing schedules.",
+  "Veículo e motorista à sua disposição para reuniões, visitas e agendas variáveis.",
+  "Véhicule et chauffeur à votre disposition pour réunions, visites et agendas mouvants.",
+  "车辆与司机随时待命，适应会议、拜访及临时变动的安排。"
+ ],
+ "s3.t": [
+  "Transporte corporativo",
+  "Corporate transport",
+  "Transporte corporativo",
+  "Transport d’entreprise",
+  "企业用车"
+ ],
+ "s3.d": [
+  "Contratos recurrentes para directivos, invitados y equipos, con un único canal de coordinación.",
+  "Recurring contracts for executives, guests and teams, with a single point of coordination.",
+  "Contratos recorrentes para diretores, convidados e equipes, com um único canal de coordenação.",
+  "Contrats réguliers pour dirigeants, invités et équipes, avec un interlocuteur unique.",
+  "为高管、贵宾及团队提供长期合约服务，统一对接。"
+ ],
+ "s4.t": [
+  "Delegaciones y eventos",
+  "Delegations and events",
+  "Delegações e eventos",
+  "Délégations et événements",
+  "代表团与活动"
+ ],
+ "s4.d": [
+  "Logística de varios vehículos para congresos, ferias, giras de negocios y celebraciones privadas.",
+  "Multi-vehicle logistics for conferences, trade shows, roadshows and private celebrations.",
+  "Logística com vários veículos para congressos, feiras, viagens de negócios e celebrações privadas.",
+  "Logistique multi-véhicules pour congrès, salons, tournées d’affaires et réceptions privées.",
+  "为会议、展会、商务考察及私人庆典提供多车调度。"
+ ],
+ "s5.t": [
+  "Artistas y producciones",
+  "Artists and productions",
+  "Artistas e produções",
+  "Artistes et productions",
+  "艺人与制作团队"
+ ],
+ "s5.d": [
+  "Movilidad reservada para artistas, representantes y equipos técnicos, con horarios extendidos.",
+  "Private mobility for artists, managers and crews, with extended hours.",
+  "Mobilidade reservada para artistas, empresários e equipes técnicas, com horários estendidos.",
+  "Déplacements réservés aux artistes, agents et équipes techniques, en horaires étendus.",
+  "为艺人、经纪人及技术团队提供私密出行，支持长时段服务。"
+ ],
+ "s6.t": [
+  "Recorridos intermunicipales",
+  "Intercity journeys",
+  "Viagens intermunicipais",
+  "Trajets interurbains",
+  "城际出行"
+ ],
+ "s6.d": [
+  "Desplazamientos privados desde Bogotá hacia otros destinos de Colombia.",
+  "Private travel from Bogotá to other destinations in Colombia.",
+  "Deslocamentos privados de Bogotá para outros destinos da Colômbia.",
+  "Trajets privés depuis Bogotá vers d’autres destinations de Colombie.",
+  "从波哥大前往哥伦比亚其他目的地的专车服务。"
+ ],
+ "fl.title": [
+  "El vehículo adecuado para cada ocasión",
+  "The right vehicle for every occasion",
+  "O veículo certo para cada ocasião",
+  "Le véhicule juste pour chaque occasion",
+  "每个场合的理想座驾"
+ ],
+ "fl.all": [
+  "Todos",
+  "All",
+  "Todos",
+  "Tous",
+  "全部"
+ ],
+ "fl.std": [
+  "Sin blindaje",
+  "Non-armored",
+  "Sem blindagem",
+  "Non blindés",
+  "非防弹"
+ ],
+ "fl.arm": [
+  "Blindados",
+  "Armored",
+  "Blindados",
+  "Blindés",
+  "防弹"
+ ],
+ "fl.note": [
+  "Imágenes de referencia. El modelo exacto, año y capacidad se confirman en la cotización según disponibilidad.",
+  "Images for reference. Exact model, year and capacity are confirmed in your quote, subject to availability.",
+  "Imagens de referência. Modelo, ano e capacidade são confirmados na cotação, conforme disponibilidade.",
+  "Photos non contractuelles. Modèle, année et capacité sont confirmés au devis, selon disponibilité.",
+  "图片仅供参考。具体车型、年份及载客量以报价确认及实际可用情况为准。"
+ ],
+ "tag.std": [
+  "Con conductor",
+  "Chauffeured",
+  "Com motorista",
+  "Avec chauffeur",
+  "含司机"
+ ],
+ "tag.arm": [
+  "Blindado",
+  "Armored",
+  "Blindado",
+  "Blindé",
+  "防弹"
+ ],
+ "similar": [
+  "o similar",
+  "or similar",
+  "ou similar",
+  "ou similaire",
+  "或同级车型"
+ ],
+ "sp.pax": [
+  "Pasajeros",
+  "Passengers",
+  "Passageiros",
+  "Passagers",
+  "乘客"
+ ],
+ "sp.bags": [
+  "Maletas",
+  "Bags",
+  "Malas",
+  "Bagages",
+  "行李"
+ ],
+ "car.sedan": [
+  "Sedán ejecutivo",
+  "Executive sedan",
+  "Sedã executivo",
+  "Berline d’affaires",
+  "商务轿车"
+ ],
+ "car.sedan.d": [
+  "Traslados y reuniones con la sobriedad de siempre.",
+  "Understated elegance for transfers and meetings.",
+  "Sobriedade para traslados e reuniões.",
+  "La sobriété idéale pour transferts et rendez-vous.",
+  "适合接送与商务会晤，低调得体。"
+ ],
+ "car.suv": [
+  "SUV premium",
+  "Premium SUV",
+  "SUV premium",
+  "SUV premium",
+  "豪华 SUV"
+ ],
+ "car.suv.d": [
+  "Amplitud, presencia y confort dentro y fuera de la ciudad.",
+  "Space, presence and comfort in and beyond the city.",
+  "Espaço, presença e conforto dentro e fora da cidade.",
+  "Espace, prestance et confort, en ville comme au-delà.",
+  "宽敞气派，市内外出行同样舒适。"
+ ],
+ "car.suburb": [
+  "SUV gran formato",
+  "Full-size SUV",
+  "SUV de grande porte",
+  "Grand SUV",
+  "大型 SUV"
+ ],
+ "car.suburb.d": [
+  "Para equipos pequeños que viajan con equipaje.",
+  "For small teams travelling with luggage.",
+  "Para pequenas equipes com bagagem.",
+  "Pour les petites équipes avec bagages.",
+  "适合携带行李的小型团队。"
+ ],
+ "car.suvarm": [
+  "SUV blindada",
+  "Armored SUV",
+  "SUV blindado",
+  "SUV blindé",
+  "防弹 SUV"
+ ],
+ "car.suvarm.d": [
+  "Protección con apariencia discreta para la agenda diaria.",
+  "Discreet-looking protection for the daily schedule.",
+  "Proteção com aparência discreta para o dia a dia.",
+  "Une protection discrète pour l’agenda quotidien.",
+  "外观低调的防护，适合日常行程。"
+ ],
+ "car.subarm": [
+  "SUV blindada de representación",
+  "Armored flagship SUV",
+  "SUV blindado de representação",
+  "SUV blindé de prestige",
+  "礼宾级防弹 SUV"
+ ],
+ "car.subarm.d": [
+  "Para altos cargos y visitantes de perfil elevado.",
+  "For senior officials and high-profile visitors.",
+  "Para altos cargos e visitantes de alto perfil.",
+  "Pour hauts responsables et visiteurs de premier plan.",
+  "专为高层人士及重要访客而设。"
+ ],
+ "car.van": [
+  "Van ejecutiva",
+  "Executive van",
+  "Van executiva",
+  "Van d’affaires",
+  "商务厢车"
+ ],
+ "car.van.d": [
+  "Delegaciones y grupos, sin dividir al equipo.",
+  "Delegations and groups, travelling together.",
+  "Delegações e grupos, sem dividir a equipe.",
+  "Délégations et groupes, réunis à bord.",
+  "代表团及团体同车出行。"
+ ],
+ "ar.title": [
+  "Protección que no se anuncia",
+  "Protection that goes unannounced",
+  "Proteção que não se anuncia",
+  "Une protection qui ne s’affiche pas",
+  "不张扬的防护"
+ ],
+ "ar.lead": [
+  "Vehículos blindados con apariencia sobria, pensados para visitantes internacionales, altos cargos y personas con exposición pública.",
+  "Armored vehicles with an understated look, for international visitors, senior executives and public figures.",
+  "Veículos blindados de aparência sóbria, para visitantes internacionais, altos cargos e figuras públicas.",
+  "Des véhicules blindés à l’allure sobre, pour visiteurs internationaux, dirigeants et personnalités.",
+  "外观沉稳的防弹车辆，适合国际访客、企业高层及公众人物。"
+ ],
+ "ar.1": [
+  "Nivel de blindaje informado y confirmado antes de reservar",
+  "Armor level disclosed and confirmed before booking",
+  "Nível de blindagem informado e confirmado antes da reserva",
+  "Niveau de blindage communiqué et confirmé avant réservation",
+  "预订前告知并确认防弹等级"
+ ],
+ "ar.2": [
+  "Conductores habituados a la operación de vehículos blindados",
+  "Chauffeurs experienced with armored vehicles",
+  "Motoristas habituados a veículos blindados",
+  "Chauffeurs habitués aux véhicules blindés",
+  "司机熟悉防弹车辆驾驶"
+ ],
+ "ar.3": [
+  "Itinerarios tratados con estricta confidencialidad",
+  "Itineraries handled in strict confidence",
+  "Itinerários tratados com total confidencialidade",
+  "Itinéraires traités en toute confidentialité",
+  "行程信息严格保密"
+ ],
+ "ar.cta": [
+  "Cotizar vehículo blindado",
+  "Quote an armored vehicle",
+  "Cotar veículo blindado",
+  "Devis véhicule blindé",
+  "防弹车询价"
+ ],
+ "st.eye": [
+  "Nuestro estándar",
+  "Our standard",
+  "Nosso padrão",
+  "Notre exigence",
+  "服务标准"
+ ],
+ "st.title": [
+  "La calidad está en los detalles",
+  "Quality lives in the details",
+  "A qualidade está nos detalhes",
+  "La qualité est dans le détail",
+  "品质见于细节"
+ ],
+ "q1.t": [
+  "Puntualidad",
+  "Punctuality",
+  "Pontualidade",
+  "Ponctualité",
+  "准时"
+ ],
+ "q1.d": [
+  "El conductor llega antes de la hora acordada y conoce la ruta antes de iniciar.",
+  "Your chauffeur arrives early and knows the route before setting off.",
+  "O motorista chega antes do horário e conhece a rota antes de partir.",
+  "Le chauffeur arrive en avance et connaît l’itinéraire avant de partir.",
+  "司机提前到达，出发前已熟悉路线。"
+ ],
+ "q2.t": [
+  "Discreción",
+  "Discretion",
+  "Discrição",
+  "Discrétion",
+  "私密"
+ ],
+ "q2.d": [
+  "Lo que se conversa a bordo se queda a bordo. Su agenda no se comparte.",
+  "What is said on board stays on board. Your schedule is never shared.",
+  "O que se conversa a bordo fica a bordo. Sua agenda não é compartilhada.",
+  "Ce qui se dit à bord reste à bord. Votre agenda n’est jamais communiqué.",
+  "车内谈话绝不外传，您的行程不会被分享。"
+ ],
+ "q3.t": [
+  "Presentación",
+  "Presentation",
+  "Apresentação",
+  "Présentation",
+  "形象"
+ ],
+ "q3.d": [
+  "Vehículos impecables y conductores con presentación ejecutiva y trato cordial.",
+  "Immaculate vehicles and well-presented, courteous chauffeurs.",
+  "Veículos impecáveis e motoristas bem apresentados e cordiais.",
+  "Véhicules impeccables et chauffeurs soignés et courtois.",
+  "车辆整洁如新，司机着装得体、待人有礼。"
+ ],
+ "q4.t": [
+  "Respaldo",
+  "Support",
+  "Suporte",
+  "Accompagnement",
+  "保障"
+ ],
+ "q4.d": [
+  "Un equipo comercial y operativo disponible para ajustar cambios sobre la marcha.",
+  "A sales and operations team ready to handle changes on the go.",
+  "Uma equipe comercial e operacional pronta para ajustar mudanças.",
+  "Une équipe commerciale et opérationnelle prête à gérer les imprévus.",
+  "商务与运营团队随时协调行程变更。"
+ ],
+ "co.eye": [
+  "Empresas y aliados",
+  "Companies and partners",
+  "Empresas e parceiros",
+  "Entreprises et partenaires",
+  "企业与合作伙伴"
+ ],
+ "co.title": [
+  "Una extensión de su equipo de servicio",
+  "An extension of your service team",
+  "Uma extensão da sua equipe de serviço",
+  "Le prolongement de votre équipe",
+  "您服务团队的延伸"
+ ],
+ "co.lead": [
+  "Trabajamos con áreas de viajes corporativos, departamentos de concierge, agencias y operadores turísticos que necesitan un proveedor que responda por su nombre.",
+  "We work with corporate travel teams, concierge desks, agencies and tour operators who need a supplier that protects their reputation.",
+  "Trabalhamos com áreas de viagens corporativas, concierges, agências e operadores que precisam de um fornecedor que honre o seu nome.",
+  "Nous accompagnons services voyages, conciergeries, agences et voyagistes qui ont besoin d’un prestataire digne de leur nom.",
+  "我们与企业差旅部门、礼宾部、旅行社及旅游运营商合作，做值得托付声誉的供应商。"
+ ],
+ "co.cta": [
+  "Proponer una alianza",
+  "Propose a partnership",
+  "Propor uma parceria",
+  "Proposer un partenariat",
+  "洽谈合作"
+ ],
+ "h1.t": [
+  "Solicite",
+  "Request",
+  "Solicite",
+  "Demandez",
+  "提交需求"
+ ],
+ "h1.d": [
+  "Cuéntenos fecha, recorrido, pasajeros y si requiere blindaje.",
+  "Tell us the date, route, passengers and whether you need armor.",
+  "Informe data, trajeto, passageiros e se precisa de blindagem.",
+  "Indiquez date, trajet, passagers et besoin de blindage.",
+  "告诉我们日期、路线、人数及是否需要防弹车。"
+ ],
+ "h2.t": [
+  "Confirme",
+  "Confirm",
+  "Confirme",
+  "Confirmez",
+  "确认方案"
+ ],
+ "h2.d": [
+  "Reciba la propuesta con vehículo y tarifa, y apruébela.",
+  "Receive a proposal with vehicle and rate, then approve it.",
+  "Receba a proposta com veículo e tarifa e aprove.",
+  "Recevez la proposition avec véhicule et tarif, puis validez.",
+  "收到含车型与价格的方案后确认。"
+ ],
+ "h3.t": [
+  "Viaje",
+  "Travel",
+  "Viaje",
+  "Voyagez",
+  "安心出行"
+ ],
+ "h3.d": [
+  "Antes del servicio le compartimos los datos del conductor y del vehículo.",
+  "Before the service we share your chauffeur and vehicle details.",
+  "Antes do serviço enviamos os dados do motorista e do veículo.",
+  "Avant la course, nous vous transmettons les coordonnées du chauffeur et du véhicule.",
+  "服务前我们会发送司机与车辆信息。"
+ ],
+ "cv.eye": [
+  "Cobertura",
+  "Coverage",
+  "Cobertura",
+  "Couverture",
+  "服务范围"
+ ],
+ "cv.title": [
+  "Desde Bogotá, con visión internacional",
+  "From Bogotá, with an international outlook",
+  "De Bogotá, com visão internacional",
+  "Depuis Bogotá, avec une vision internationale",
+  "立足波哥大，放眼国际"
+ ],
+ "cv.1": [
+  "Operación principal",
+  "Home base",
+  "Operação principal",
+  "Base principale",
+  "主要运营地"
+ ],
+ "cv.2": [
+  "Recorridos y servicios bajo solicitud",
+  "Journeys and services on request",
+  "Viagens e serviços sob consulta",
+  "Trajets et services sur demande",
+  "按需提供"
+ ],
+ "cv.us": [
+  "Estados Unidos",
+  "United States",
+  "Estados Unidos",
+  "États-Unis",
+  "美国"
+ ],
+ "cv.3": [
+  "Próximamente",
+  "Coming soon",
+  "Em breve",
+  "Bientôt",
+  "即将开通"
+ ],
+ "fq.title": [
+  "Preguntas frecuentes",
+  "Frequently asked questions",
+  "Perguntas frequentes",
+  "Questions fréquentes",
+  "常见问题"
+ ],
+ "fq1.q": [
+  "¿El servicio incluye conductor?",
+  "Is a chauffeur included?",
+  "O serviço inclui motorista?",
+  "Le chauffeur est-il inclus ?",
+  "服务是否包含司机？"
+ ],
+ "fq1.a": [
+  "Sí. Todos nuestros vehículos se prestan con conductor profesional.",
+  "Yes. All our vehicles come with a professional chauffeur.",
+  "Sim. Todos os veículos são oferecidos com motorista profissional.",
+  "Oui. Tous nos véhicules sont fournis avec un chauffeur professionnel.",
+  "是的，所有车辆均配备专业司机。"
+ ],
+ "fq2.q": [
+  "¿Puedo solicitar un vehículo blindado?",
+  "Can I request an armored vehicle?",
+  "Posso solicitar um veículo blindado?",
+  "Puis-je demander un véhicule blindé ?",
+  "可以预订防弹车吗？"
+ ],
+ "fq2.a": [
+  "Sí. Indíquelo en la solicitud; confirmamos nivel de blindaje y disponibilidad antes de reservar.",
+  "Yes. Mention it in your request; we confirm armor level and availability before booking.",
+  "Sim. Indique na solicitação; confirmamos nível e disponibilidade antes da reserva.",
+  "Oui. Précisez-le dans votre demande ; nous confirmons niveau et disponibilité avant réservation.",
+  "可以。请在需求中注明，我们会在预订前确认防弹等级与车辆情况。"
+ ],
+ "fq3.q": [
+  "¿Con cuánta anticipación debo reservar?",
+  "How far ahead should I book?",
+  "Com quanta antecedência devo reservar?",
+  "Combien de temps à l’avance réserver ?",
+  "需要提前多久预订？"
+ ],
+ "fq3.a": [
+  "Recomendamos hacerlo cuanto antes, en especial para blindados y grupos. Para solicitudes urgentes escríbanos por WhatsApp.",
+  "As early as possible, especially for armored vehicles and groups. For urgent requests, message us on WhatsApp.",
+  "O quanto antes, sobretudo para blindados e grupos. Para urgências, fale conosco pelo WhatsApp.",
+  "Le plus tôt possible, surtout pour les blindés et les groupes. En cas d’urgence, écrivez-nous sur WhatsApp.",
+  "建议尽早预订，防弹车与团体用车尤甚。紧急需求请通过 WhatsApp 联系。"
+ ],
+ "fq4.q": [
+  "¿Atienden empresas con servicios recurrentes?",
+  "Do you serve companies on a recurring basis?",
+  "Atendem empresas com serviços recorrentes?",
+  "Proposez-vous des services réguliers aux entreprises ?",
+  "是否提供企业长期服务？"
+ ],
+ "fq4.a": [
+  "Sí. Preparamos propuestas para contratos corporativos, hoteles y agencias.",
+  "Yes. We prepare proposals for corporate contracts, hotels and agencies.",
+  "Sim. Preparamos propostas para contratos corporativos, hotéis e agências.",
+  "Oui. Nous préparons des offres pour entreprises, hôtels et agences.",
+  "是的，我们为企业合约、酒店及旅行社定制方案。"
+ ],
+ "ct.title": [
+  "Solicite su cotización",
+  "Request your quote",
+  "Solicite sua cotação",
+  "Demandez votre devis",
+  "获取专属报价"
+ ],
+ "ct.lead": [
+  "Complete los datos y continúe la conversación con nuestro equipo comercial por WhatsApp.",
+  "Fill in the details and continue the conversation with our team on WhatsApp.",
+  "Preencha os dados e continue a conversa com nossa equipe pelo WhatsApp.",
+  "Renseignez vos informations et poursuivez l’échange avec notre équipe sur WhatsApp.",
+  "填写信息后，通过 WhatsApp 与我们的商务团队继续沟通。"
+ ],
+ "ft.line": [
+  "Transporte ejecutivo, corporativo y privado de pasajeros.",
+  "Executive, corporate and private passenger transport.",
+  "Transporte executivo, corporativo e privado de passageiros.",
+  "Transport de personnes : affaires, entreprises et particuliers.",
+  "高端商务、企业及私人客运服务。"
+ ],
+ "ft.credits": [
+  "Créditos fotográficos",
+  "Photo credits",
+  "Créditos das fotos",
+  "Crédits photo",
+  "图片来源"
+ ],
+ "nav.about": [
+  "Nosotros",
+  "About",
+  "Sobre nós",
+  "À propos",
+  "关于我们"
+ ],
+ "more": [
+  "Conocer más",
+  "Learn more",
+  "Saiba mais",
+  "En savoir plus",
+  "了解更多"
+ ],
+ "all.services": [
+  "Todos los servicios",
+  "All services",
+  "Todos os serviços",
+  "Tous les services",
+  "全部服务"
+ ],
+ "all.fleet": [
+  "Flota completa",
+  "Full fleet",
+  "Frota completa",
+  "Toute la flotte",
+  "完整车队"
+ ],
+ "band.title": [
+  "¿Cuál es su próximo trayecto?",
+  "Where is your next journey?",
+  "Qual é o seu próximo trajeto?",
+  "Quel est votre prochain trajet ?",
+  "您的下一段行程去往何处？"
+ ],
+ "ph.services": [
+  "Del aeropuerto a una gira de varios días, con el mismo nivel de atención.",
+  "From an airport pick-up to a multi-day roadshow, with the same level of care.",
+  "Do aeroporto a uma viagem de vários dias, com o mesmo nível de atenção.",
+  "D’un accueil à l’aéroport à une tournée de plusieurs jours, avec la même attention.",
+  "从机场接送到多日商务行程，服务水准始终如一。"
+ ],
+ "ph.fleet": [
+  "Sedanes, SUV y vans, con y sin blindaje, siempre con conductor.",
+  "Sedans, SUVs and vans, armored and non-armored, always chauffeured.",
+  "Sedãs, SUVs e vans, com e sem blindagem, sempre com motorista.",
+  "Berlines, SUV et vans, blindés ou non, toujours avec chauffeur.",
+  "轿车、SUV 与商务厢车，防弹与非防弹可选，均配司机。"
+ ],
+ "ph.about": [
+  "Transporte ejecutivo y privado desde Bogotá, con estándares internacionales.",
+  "Executive and private transport from Bogotá, to international standards.",
+  "Transporte executivo e privado a partir de Bogotá, com padrões internacionais.",
+  "Transport d’affaires et privé depuis Bogotá, aux standards internationaux.",
+  "立足波哥大，以国际标准提供商务与私人出行服务。"
+ ],
+ "ab.mission": [
+  "Misión",
+  "Mission",
+  "Missão",
+  "Mission",
+  "使命"
+ ],
+ "ab.mission.t": [
+  "Proporcionar soluciones de transporte ejecutivo, privado y corporativo, ofreciendo experiencias de movilidad seguras, confiables y personalizadas, respaldadas por altos estándares de calidad, profesionalismo y excelencia operativa.",
+  "To provide executive, private and corporate transport solutions, delivering safe, reliable and tailored mobility experiences backed by high standards of quality, professionalism and operational excellence.",
+  "Oferecer soluções de transporte executivo, privado e corporativo, com experiências de mobilidade seguras, confiáveis e personalizadas, apoiadas em altos padrões de qualidade, profissionalismo e excelência operacional.",
+  "Proposer des solutions de transport d’affaires et privé, offrant une mobilité sûre, fiable et sur mesure, portée par des standards élevés de qualité, de professionnalisme et d’excellence opérationnelle.",
+  "提供高管、私人及企业出行解决方案，以高标准的品质、专业与卓越运营，打造安全、可靠、量身定制的出行体验。"
+ ],
+ "ab.vision": [
+  "Visión",
+  "Vision",
+  "Visão",
+  "Vision",
+  "愿景"
+ ],
+ "ab.vision.t": [
+  "Consolidarnos como una compañía referente en transporte ejecutivo y corporativo a nivel internacional, reconocida por la excelencia de nuestro servicio, la confianza de nuestros clientes y nuestra capacidad de ofrecer soluciones de movilidad adaptadas a un mercado global.",
+  "To become an international reference in executive and corporate transport, recognised for service excellence, client trust and mobility solutions fit for a global market.",
+  "Consolidar-nos como referência internacional em transporte executivo e corporativo, reconhecida pela excelência do serviço, pela confiança dos clientes e por soluções adaptadas a um mercado global.",
+  "Devenir une référence internationale du transport d’affaires, reconnue pour l’excellence de son service, la confiance de ses clients et des solutions adaptées à un marché mondial.",
+  "成为国际商务与企业出行领域的标杆，以卓越服务、客户信赖及面向全球市场的出行方案赢得认可。"
+ ],
+ "dt.inc": [
+  "El servicio incluye",
+  "The service includes",
+  "O serviço inclui",
+  "Le service comprend",
+  "服务包含"
+ ],
+ "dt.1": [
+  "Conductor profesional",
+  "Professional chauffeur",
+  "Motorista profissional",
+  "Chauffeur professionnel",
+  "专业司机"
+ ],
+ "dt.2": [
+  "Coordinación previa del itinerario",
+  "Itinerary coordinated in advance",
+  "Coordenação prévia do itinerário",
+  "Coordination préalable de l’itinéraire",
+  "行程事先协调"
+ ],
+ "dt.3": [
+  "Datos del conductor y vehículo antes del servicio",
+  "Chauffeur and vehicle details before the service",
+  "Dados do motorista e veículo antes do serviço",
+  "Coordonnées du chauffeur et du véhicule avant la course",
+  "服务前提供司机与车辆信息"
+ ],
+ "dt.quote": [
+  "Cotizar este vehículo",
+  "Quote this vehicle",
+  "Cotar este veículo",
+  "Devis pour ce véhicule",
+  "为此车型询价"
+ ],
+ "au.title": [
+  "A quién acompañamos",
+  "Who we serve",
+  "Quem atendemos",
+  "Qui nous accompagnons",
+  "服务对象"
+ ],
+ "au.1": [
+  "Ejecutivos y altos cargos",
+  "Executives and senior officials",
+  "Executivos e altos cargos",
+  "Dirigeants et hauts responsables",
+  "企业高管与要员"
+ ],
+ "au.2": [
+  "Multinacionales y organizaciones internacionales",
+  "Multinationals and international organisations",
+  "Multinacionais e organizações internacionais",
+  "Multinationales et organisations internationales",
+  "跨国公司与国际组织"
+ ],
+ "au.3": [
+  "Hoteles y concierge",
+  "Hotels and concierge desks",
+  "Hotéis e concierges",
+  "Hôtels et conciergeries",
+  "酒店与礼宾部"
+ ],
+ "au.4": [
+  "Agencias y operadores turísticos",
+  "Travel agencies and tour operators",
+  "Agências e operadores de turismo",
+  "Agences et voyagistes",
+  "旅行社与旅游运营商"
+ ],
+ "au.5": [
+  "Artistas y productores",
+  "Artists and producers",
+  "Artistas e produtores",
+  "Artistes et producteurs",
+  "艺人与制作人"
+ ],
+ "au.6": [
+  "Viajeros y clientes particulares",
+  "Travellers and private clients",
+  "Viajantes e clientes particulares",
+  "Voyageurs et particuliers",
+  "旅客与私人客户"
+ ],
+ "pv.title": [
+  "Tratamiento de datos",
+  "Data handling",
+  "Tratamento de dados",
+  "Traitement des données",
+  "数据处理"
+ ],
+ "pv.1": [
+  "Los datos del formulario se usan únicamente para atender su solicitud. El sitio no los almacena: se envían a Black Line Group a través de WhatsApp cuando usted pulsa enviar.",
+  "Form data is used only to handle your request. This website does not store it: it is sent to Black Line Group via WhatsApp when you press send.",
+  "Os dados do formulário são usados apenas para atender sua solicitação. O site não os armazena: são enviados à Black Line Group pelo WhatsApp quando você envia.",
+  "Les données du formulaire servent uniquement à traiter votre demande. Le site ne les conserve pas : elles sont transmises à Black Line Group via WhatsApp lorsque vous envoyez.",
+  "表单数据仅用于处理您的请求。本网站不存储数据，仅在您点击发送时通过 WhatsApp 发送给 Black Line Group。"
+ ],
+ "pv.2": [
+  "Conforme a la Ley 1581 de 2012 de Colombia, puede solicitar la consulta, corrección o eliminación de sus datos escribiendo a nuestro WhatsApp.",
+  "Under Colombian Law 1581 of 2012, you may ask to access, correct or delete your data by messaging us on WhatsApp.",
+  "Nos termos da Lei colombiana 1581 de 2012, você pode solicitar acesso, correção ou exclusão dos dados pelo nosso WhatsApp.",
+  "Conformément à la loi colombienne 1581 de 2012, vous pouvez demander l’accès, la rectification ou la suppression de vos données via WhatsApp.",
+  "依据哥伦比亚 2012 年第 1581 号法律，您可通过 WhatsApp 申请查询、更正或删除您的数据。"
+ ],
+ "cr.note": [
+  "Imágenes de referencia, editadas (color, fondo y placas).",
+  "Reference images, edited (colour, background and plates).",
+  "Imagens de referência, editadas (cor, fundo e placas).",
+  "Photos non contractuelles, retouchées (couleurs, fond et plaques).",
+  "参考图片，已编辑（色彩、背景及车牌）。"
+ ]
+}
