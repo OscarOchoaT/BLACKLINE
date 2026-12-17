@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Band } from "@/components/Blocks";
 import { FLEET, getT, pageMeta } from "@/lib/site";
+import Specs from "@/components/Specs";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => FLEET.map(c => ({ id: c.slug }));
@@ -24,10 +25,7 @@ export default async function Vehicle({ params }) {
             <h1>{t(`car.${car.id}`)}</h1>
             <p className="fine">{t(`cat.${car.cat}`)} · {t(car.arm ? "tag.arm" : "tag.std")}</p>
             <p>{t(`car.${car.id}.d`)}</p>
-            <div className="specs">
-              <div><b>{car.pax}</b><span>{t("sp.pax")}</span></div>
-              <div><b>{car.bags}</b><span>{t("sp.bags")}</span></div>
-            </div>
+            <Specs car={car} lang={lang} />
             <p className="eyebrow">{t("dt.inc")}</p>
             <ul>{[1, 2, 3].map(i => <li key={i}>{t(`dt.${i}`)}</li>)}</ul>
             <Link className="btn btn-solid" href={`/${lang}/contacto/?vehicle=${car.id}`}>{t("dt.quote")}</Link>

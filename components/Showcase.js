@@ -2,10 +2,11 @@
 import Link from "next/link";
 import { useState } from "react";
 import { FLEET, getT } from "@/lib/site";
+import Specs from "@/components/Specs";
 
 export default function Showcase({ lang }) {
   const t = getT(lang);
-  const [id, setId] = useState("tahoe");
+  const [id, setId] = useState("suburban");
   const car = FLEET.find(c => c.id === id);
   return (
     <section className="show">
@@ -27,10 +28,7 @@ export default function Showcase({ lang }) {
             <h3>{t(`car.${car.id}`)}</h3>
             <p className="fine">{t(`cat.${car.cat}`)}</p>
           </div>
-          <div className="specs">
-            <div><b>{car.pax}</b><span>{t("sp.pax")}</span></div>
-            <div><b>{car.bags}</b><span>{t("sp.bags")}</span></div>
-          </div>
+          <Specs car={car} lang={lang} />
           <div className="actions">
             <Link className="btn btn-line" href={`/${lang}/flota/${car.slug}/`}>{t("more")}</Link>
             <Link className="btn btn-solid" href={`/${lang}/contacto/?vehicle=${car.id}`}>{t("cta.quote")}</Link>

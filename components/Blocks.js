@@ -38,6 +38,7 @@ export function ServiceList({ lang, limit, more }) {
         <ol className="srv-list">
           {SERVICES.slice(0, limit).map(([id, k]) => <li key={id} id={id}><h3>{t(`${k}.t`)}</h3><p>{t(`${k}.d`)}</p></li>)}
         </ol>
+        {!limit && <p className="extra">{t("srv.extra")}</p>}
         {more && <Link className="btn btn-line more" href={`/${lang}/servicios/`}>{t("all.services")}</Link>}
       </div>
     </section>
@@ -52,7 +53,7 @@ export function Standard({ lang }) {
         <p className="eyebrow">{t("st.eye")}</p>
         <h2>{t("st.title")}</h2>
         <div className="quad">
-          {[1, 2, 3, 4].map(i => <article key={i}><h3>{t(`q${i}.t`)}</h3><p>{t(`q${i}.d`)}</p></article>)}
+          {[1, 2, 3, 4, 5].map(i => <article key={i}><h3>{t(`q${i}.t`)}</h3><p>{t(`q${i}.d`)}</p></article>)}
         </div>
       </div>
     </section>

@@ -4,3 +4,7 @@ out/
 
 .idea/
 .vercel/
+
+# originales del cliente (no publicar)
+CARROS/
+*.pdf

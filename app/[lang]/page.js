@@ -40,6 +40,7 @@ export default async function Home({ params }) {
       <section className="statement light">
         <div className="wrap">
           <span className="rule" aria-hidden="true" />
+          <p className="eyebrow philosophy" lang="en">{t("intro.eye")}</p>
           <p className="big">{t("intro.big")}</p>
           <div className="cols"><p>{t("intro.a")}</p><p>{t("intro.b")}</p></div>
         </div>

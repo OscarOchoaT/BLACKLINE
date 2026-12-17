@@ -1,4 +1,24 @@
 {
+ "intro.eye": ["A higher class of experience", "A higher class of experience", "A higher class of experience", "A higher class of experience", "A higher class of experience"],
+ "q5.d": ["Soluciones adaptadas a las necesidades de cada cliente.", "Solutions tailored to each client’s needs.", "Soluções adaptadas às necessidades de cada cliente.", "Des solutions adaptées à chaque client.", "按每位客户的需求量身定制。"],
+ "q5.t": ["Atención personalizada", "Personal attention", "Atendimento personalizado", "Attention personnalisée", "专属服务"],
+ "srv.extra": ["Servicio complementario: traducción e interpretación profesional, bajo solicitud.", "Additional service: professional translation and interpreting, on request.", "Serviço complementar: tradução e interpretação profissional, sob solicitação.", "Service complémentaire : traduction et interprétation professionnelles, sur demande.", "增值服务：专业笔译与口译，可按需预约。"],
+ "s8.d": ["Recorridos diseñados según su agenda, horarios y preferencias.", "Routes designed around your agenda, schedule and preferences.", "Roteiros conforme sua agenda, horários e preferências.", "Des parcours conçus selon votre agenda, vos horaires et vos préférences.", "根据您的日程、时间与偏好设计路线。"],
+ "s8.t": ["Itinerarios personalizados", "Tailored itineraries", "Itinerários personalizados", "Itinéraires sur mesure", "定制行程"],
+ "s7.d": ["Conductores bilingües y asistencia lingüística durante el recorrido.", "Bilingual chauffeurs and language assistance during the journey.", "Motoristas bilíngues e apoio linguístico no trajeto.", "Chauffeurs bilingues et assistance linguistique pendant le trajet.", "双语司机，全程提供语言协助。"],
+ "s7.t": ["Conductores bilingües", "Bilingual chauffeurs", "Motoristas bilíngues", "Chauffeurs bilingues", "双语司机"],
+ "pax.h1": ["9 pasajeros sin equipaje · 7 con equipaje", "9 passengers without luggage · 7 with luggage", "9 passageiros sem bagagem · 7 com bagagem", "9 passagers sans bagages · 7 avec bagages", "无行李可乘9人，带行李可乘7人"],
+ "bags.vito": ["Una opción: 10 de cabina, 8 estándar de bodega o 6 extragrandes", "One of: 10 cabin, 8 standard checked or 6 extra-large bags", "Uma opção: 10 de cabine, 8 despachadas padrão ou 6 extragrandes", "Au choix : 10 cabine, 8 en soute standard ou 6 XL", "任选其一：登机箱10件、标准托运箱8件或超大箱6件"],
+ "bags.suburban": ["2 maletas extragrandes · 2 grandes · 4 de cabina", "2 extra-large · 2 large · 4 cabin bags", "2 malas extragrandes · 2 grandes · 4 de cabine", "2 valises XL · 2 grandes · 4 cabine", "超大箱2件 · 大箱2件 · 登机箱4件"],
+ "bags.tahoe": ["2 maletas extragrandes · 2 grandes · 4 de cabina", "2 extra-large · 2 large · 4 cabin bags", "2 malas extragrandes · 2 grandes · 4 de cabine", "2 valises XL · 2 grandes · 4 cabine", "超大箱2件 · 大箱2件 · 登机箱4件"],
+ "bags.corolla": ["1 maleta extragrande · 1 grande · 2 de cabina", "1 extra-large · 1 large · 2 cabin bags", "1 mala extragrande · 1 grande · 2 de cabine", "1 valise XL · 1 grande · 2 cabine", "超大箱1件 · 大箱1件 · 登机箱2件"],
+ "tbd": ["Por definir", "To be confirmed", "A definir", "À définir", "待定"],
+ "cat.vanT": ["Transporte grupal", "Group transport", "Transporte de grupos", "Transport de groupe", "团体运输"],
+ "cat.suvExec": ["SUV ejecutiva", "Executive SUV", "SUV executivo", "SUV d’affaires", "行政SUV"],
+ "car.suburban.d": ["Amplitud y presencia para ejecutivos e invitados.", "Space and presence for executives and guests.", "Espaço e presença para executivos e convidados.", "Espace et prestance pour dirigeants et invités.", "宽敞气派，适合高管与贵宾。"],
+ "car.suburban": ["Chevrolet Suburban", "Chevrolet Suburban", "Chevrolet Suburban", "Chevrolet Suburban", "Chevrolet Suburban"],
+ "car.vito.d": ["Van ejecutiva para equipos que viajan juntos.", "An executive van for teams travelling together.", "Van executiva para equipes que viajam juntas.", "Un van d’affaires pour les équipes qui voyagent ensemble.", "适合团队同行的行政商务车。"],
+ "car.vito": ["Mercedes-Benz Vito", "Mercedes-Benz Vito", "Mercedes-Benz Vito", "Mercedes-Benz Vito", "Mercedes-Benz Vito"],
  "car.corolla": ["Toyota Corolla", "Toyota Corolla", "Toyota Corolla", "Toyota Corolla", "Toyota Corolla"],
  "car.corolla.d": ["Comodidad y discreción para traslados dentro de la ciudad.", "Comfort and discretion for city transfers.", "Conforto e discrição para traslados na cidade.", "Confort et discrétion pour les trajets en ville.", "舒适低调，适合市内接送。"],
  "car.clasec": ["Mercedes-Benz Clase C", "Mercedes-Benz C-Class", "Mercedes-Benz Classe C", "Mercedes-Benz Classe C", "奔驰C级"],
@@ -9,12 +29,10 @@
  "car.prado.d": ["Protección con apariencia discreta para la agenda diaria.", "Protection with a discreet appearance for your daily agenda.", "Proteção com aparência discreta para a agenda diária.", "Une protection à l’allure discrète pour l’agenda quotidien.", "外观低调的防护座驾，适合日常行程。"],
  "car.lexus": ["Lexus GX", "Lexus GX", "Lexus GX", "Lexus GX", "Lexus GX"],
  "car.lexus.d": ["Amplitud, presencia y confort dentro y fuera de la ciudad.", "Space, presence and comfort in and out of the city.", "Espaço, presença e conforto dentro e fora da cidade.", "Espace, prestance et confort en ville comme au-dehors.", "空间宽敞、气场十足，城内城外皆舒适。"],
- "car.tahoe": ["Chevrolet Tahoe", "Chevrolet Tahoe", "Chevrolet Tahoe", "Chevrolet Tahoe", "Chevrolet Tahoe"],
+ "car.tahoe": ["Chevrolet Tahoe Z71", "Chevrolet Tahoe Z71", "Chevrolet Tahoe Z71", "Chevrolet Tahoe Z71", "Chevrolet Tahoe Z71"],
  "car.tahoe.d": ["Para equipos pequeños que viajan con equipaje.", "For small teams travelling with luggage.", "Para pequenas equipes que viajam com bagagem.", "Pour les petites équipes avec bagages.", "适合携带行李的小型团队。"],
- "car.h1": ["Hyundai H1", "Hyundai H1", "Hyundai H1", "Hyundai H1", "Hyundai H1"],
+ "car.h1": ["Hyundai H-1", "Hyundai H-1", "Hyundai H-1", "Hyundai H-1", "Hyundai H-1"],
  "car.h1.d": ["Grupos y familias con espacio para todos.", "Room for everyone, for groups and families.", "Espaço para todos, para grupos e famílias.", "De la place pour tous, groupes et familles.", "团体与家庭出行，空间充足。"],
- "car.vclass": ["Mercedes-Benz Clase V", "Mercedes-Benz V-Class", "Mercedes-Benz Classe V", "Mercedes-Benz Classe V", "奔驰V级"],
- "car.vclass.d": ["Una sala de reuniones en movimiento.", "A meeting room on the move.", "Uma sala de reuniões em movimento.", "Une salle de réunion en mouvement.", "移动中的会议室。"],
  "car.sprinter": ["Mercedes-Benz Sprinter", "Mercedes-Benz Sprinter", "Mercedes-Benz Sprinter", "Mercedes-Benz Sprinter", "Mercedes-Benz Sprinter"],
  "car.sprinter.d": ["Delegaciones y grupos, sin dividir al equipo.", "Delegations and groups, travelling together.", "Delegações e grupos, sem dividir a equipe.", "Délégations et groupes, sans séparer l’équipe.", "代表团与团体出行，无需分车。"],
  "car.sprinterw": ["Mercedes-Benz Sprinter blanca", "Mercedes-Benz Sprinter, white", "Mercedes-Benz Sprinter branca", "Mercedes-Benz Sprinter blanche", "奔驰 Sprinter（白色）"],
@@ -22,7 +40,7 @@
  "cat.sedan": ["Sedán ejecutivo", "Executive sedan", "Sedã executivo", "Berline d’affaires", "行政轿车"],
  "cat.suv": ["SUV", "SUV", "SUV", "SUV", "SUV"],
  "cat.suvArm": ["SUV blindada", "Armoured SUV", "SUV blindado", "SUV blindé", "防弹SUV"],
- "cat.suvL": ["SUV gran formato", "Full-size SUV", "SUV de grande porte", "Grand SUV", "大型SUV"],
+ "cat.suvL": ["SUV premium", "Premium SUV", "SUV premium", "SUV premium", "豪华SUV"],
  "cat.van": ["Van ejecutiva", "Executive van", "Van executiva", "Van d’affaires", "商务车"],
  "cat.vanL": ["Van para grupos", "Group van", "Van para grupos", "Van pour groupes", "团体商务车"],
  "meta.title": [
@@ -243,20 +261,8 @@
   "Chaque trajet est préparé, confirmé et exécuté avec la précision qu’exige un agenda important.",
   "每一段行程都经过周密规划与确认，以重要日程所需的精准度执行。"
  ],
- "intro.a": [
-  "BLACKLINE Group presta soluciones de transporte para ejecutivos, delegaciones, hoteles, agencias, operadores internacionales, artistas y clientes privados.",
-  "BLACKLINE Group provides transport solutions for executives, delegations, hotels, agencies, international operators, artists and private clients.",
-  "A BLACKLINE Group oferece soluções de transporte para executivos, delegações, hotéis, agências, operadores internacionais, artistas e clientes particulares.",
-  "BLACKLINE Group propose des solutions de transport aux dirigeants, délégations, hôtels, agences, voyagistes internationaux, artistes et particuliers.",
-  "BLACKLINE Group 为企业高管、代表团、酒店、旅行社、国际运营商、艺人及私人客户提供出行解决方案。"
- ],
- "intro.b": [
-  "Un solo equipo coordina vehículo, conductor e itinerario, para que usted solo tenga que ocuparse de llegar.",
-  "One team coordinates vehicle, chauffeur and itinerary, so all you need to do is arrive.",
-  "Uma única equipe coordena veículo, motorista e itinerário, para que você só se preocupe em chegar.",
-  "Une seule équipe coordonne véhicule, chauffeur et itinéraire : il ne vous reste qu’à arriver.",
-  "车辆、司机与行程由同一团队统筹，您只需安心抵达。"
- ],
+ "intro.a": ["Somos una empresa colombiana especializada en transporte ejecutivo y soluciones de movilidad premium, con más de 18 años de experiencia.", "We are a Colombian company specialising in executive transport and premium mobility, with more than 18 years of experience.", "Somos uma empresa colombiana especializada em transporte executivo e mobilidade premium, com mais de 18 anos de experiência.", "Entreprise colombienne spécialisée dans le transport d’affaires et la mobilité premium, avec plus de 18 ans d’expérience.", "我们是一家哥伦比亚公司，专注高端商务出行，拥有18年以上经验。"],
+ "intro.b": ["Ofrecemos servicios personalizados que se distinguen por su profesionalismo, confiabilidad y excelencia en cada trayecto.", "Our tailored services stand out for professionalism, reliability and excellence on every journey.", "Oferecemos serviços personalizados que se distinguem pelo profissionalismo, confiabilidade e excelência em cada trajeto.", "Nos services sur mesure se distinguent par leur professionnalisme, leur fiabilité et leur excellence.", "我们提供定制服务，以专业、可靠与卓越见称。"],
  "srv.title": [
   "Soluciones para cada agenda",
   "Solutions for every schedule",
@@ -264,90 +270,18 @@
   "Des solutions pour chaque agenda",
   "满足各类日程的方案"
  ],
- "s1.t": [
-  "Traslados de aeropuerto",
-  "Airport transfers",
-  "Traslados de aeroporto",
-  "Transferts aéroport",
-  "机场接送"
- ],
- "s1.d": [
-  "Recepción en El Dorado y otros aeropuertos, con seguimiento de su vuelo y asistencia con el equipaje.",
-  "Meet and greet at El Dorado and other airports, with flight tracking and luggage assistance.",
-  "Recepção no El Dorado e em outros aeroportos, com acompanhamento do voo e auxílio com a bagagem.",
-  "Accueil à El Dorado et dans d’autres aéroports, avec suivi du vol et aide aux bagages.",
-  "在埃尔多拉多及其他机场接机，跟踪航班动态并协助搬运行李。"
- ],
- "s2.t": [
-  "Disposición por horas o días",
-  "Hourly and daily hire",
-  "Disposição por horas ou dias",
-  "Mise à disposition",
-  "按时或按日包车"
- ],
- "s2.d": [
-  "Vehículo y conductor a su disposición para reuniones, visitas y agendas cambiantes.",
-  "Vehicle and chauffeur at your disposal for meetings, visits and changing schedules.",
-  "Veículo e motorista à sua disposição para reuniões, visitas e agendas variáveis.",
-  "Véhicule et chauffeur à votre disposition pour réunions, visites et agendas mouvants.",
-  "车辆与司机随时待命，适应会议、拜访及临时变动的安排。"
- ],
- "s3.t": [
-  "Transporte corporativo",
-  "Corporate transport",
-  "Transporte corporativo",
-  "Transport d’entreprise",
-  "企业用车"
- ],
- "s3.d": [
-  "Contratos recurrentes para directivos, invitados y equipos, con un único canal de coordinación.",
-  "Recurring contracts for executives, guests and teams, with a single point of coordination.",
-  "Contratos recorrentes para diretores, convidados e equipes, com um único canal de coordenação.",
-  "Contrats réguliers pour dirigeants, invités et équipes, avec un interlocuteur unique.",
-  "为高管、贵宾及团队提供长期合约服务，统一对接。"
- ],
- "s4.t": [
-  "Delegaciones y eventos",
-  "Delegations and events",
-  "Delegações e eventos",
-  "Délégations et événements",
-  "代表团与活动"
- ],
- "s4.d": [
-  "Logística de varios vehículos para congresos, ferias, giras de negocios y celebraciones privadas.",
-  "Multi-vehicle logistics for conferences, trade shows, roadshows and private celebrations.",
-  "Logística com vários veículos para congressos, feiras, viagens de negócios e celebrações privadas.",
-  "Logistique multi-véhicules pour congrès, salons, tournées d’affaires et réceptions privées.",
-  "为会议、展会、商务考察及私人庆典提供多车调度。"
- ],
- "s5.t": [
-  "Artistas y producciones",
-  "Artists and productions",
-  "Artistas e produções",
-  "Artistes et productions",
-  "艺人与制作团队"
- ],
- "s5.d": [
-  "Movilidad reservada para artistas, representantes y equipos técnicos, con horarios extendidos.",
-  "Private mobility for artists, managers and crews, with extended hours.",
-  "Mobilidade reservada para artistas, empresários e equipes técnicas, com horários estendidos.",
-  "Déplacements réservés aux artistes, agents et équipes techniques, en horaires étendus.",
-  "为艺人、经纪人及技术团队提供私密出行，支持长时段服务。"
- ],
- "s6.t": [
-  "Recorridos intermunicipales",
-  "Intercity journeys",
-  "Viagens intermunicipais",
-  "Trajets interurbains",
-  "城际出行"
- ],
- "s6.d": [
-  "Desplazamientos privados desde Bogotá hacia otros destinos de Colombia.",
-  "Private travel from Bogotá to other destinations in Colombia.",
-  "Deslocamentos privados de Bogotá para outros destinos da Colômbia.",
-  "Trajets privés depuis Bogotá vers d’autres destinations de Colombie.",
-  "从波哥大前往哥伦比亚其他目的地的专车服务。"
- ],
+ "s1.t": ["Traslados ejecutivos", "Executive transfers", "Traslados executivos", "Transferts d’affaires", "高管接送"],
+ "s1.d": ["Vehículo y conductor para directivos, invitados y clientes privados.", "Vehicle and chauffeur for executives, guests and private clients.", "Veículo e motorista para executivos, convidados e clientes particulares.", "Véhicule et chauffeur pour dirigeants, invités et particuliers.", "为高管、贵宾及私人客户提供车辆与司机。"],
+ "s2.t": ["Traslados aeroportuarios", "Airport transfers", "Traslados de aeroporto", "Transferts aéroport", "机场接送"],
+ "s2.d": ["Recogida y entrega en el aeropuerto, coordinadas con su itinerario.", "Airport pick-up and drop-off, coordinated with your itinerary.", "Embarque e desembarque no aeroporto, coordenados com seu itinerário.", "Prise en charge et dépose à l’aéroport, coordonnées avec votre itinéraire.", "按您的行程安排机场接送。"],
+ "s3.t": ["Transporte corporativo", "Corporate transport", "Transporte corporativo", "Transport d’entreprise", "企业用车"],
+ "s3.d": ["Movilidad para empresas, directivos y equipos con un solo canal de coordinación.", "Mobility for companies, executives and teams through one point of contact.", "Mobilidade para empresas, executivos e equipes com um único canal.", "Mobilité pour entreprises, dirigeants et équipes avec un seul interlocuteur.", "为企业、高管与团队提供出行服务，统一对接。"],
+ "s4.t": ["Eventos y convenciones", "Events and conventions", "Eventos e convenções", "Événements et congrès", "活动与会展"],
+ "s4.d": ["Transporte para congresos, ferias, convenciones y celebraciones privadas.", "Transport for congresses, trade fairs, conventions and private celebrations.", "Transporte para congressos, feiras, convenções e celebrações privadas.", "Transport pour congrès, salons, conventions et réceptions privées.", "会议、展会、大会及私人庆典用车。"],
+ "s5.t": ["Delegaciones y grupos", "Delegations and groups", "Delegações e grupos", "Délégations et groupes", "代表团与团体"],
+ "s5.d": ["Vans y varios vehículos para que nadie del grupo se quede atrás.", "Vans and multiple vehicles so the whole group travels together.", "Vans e vários veículos para que o grupo viaje junto.", "Vans et plusieurs véhicules pour que le groupe voyage ensemble.", "商务车及多车安排，全团同行。"],
+ "s6.t": ["Servicio por horas", "Hourly service", "Serviço por hora", "Mise à disposition", "按小时包车"],
+ "s6.d": ["Vehículo y conductor a su disposición para reuniones y agendas cambiantes.", "Vehicle and chauffeur at your disposal for meetings and changing agendas.", "Veículo e motorista à disposição para reuniões e agendas variáveis.", "Véhicule et chauffeur à votre disposition pour réunions et agendas mouvants.", "车辆与司机随时待命，应对会议与行程变化。"],
  "fl.title": [
   "El vehículo adecuado para cada ocasión",
   "The right vehicle for every occasion",
@@ -411,13 +345,7 @@
   "Passagers",
   "乘客"
  ],
- "sp.bags": [
-  "Maletas",
-  "Bags",
-  "Malas",
-  "Bagages",
-  "行李"
- ],
+ "sp.bags": ["Equipaje", "Luggage", "Bagagem", "Bagages", "行李"],
  "ar.title": [
   "Protección que no se anuncia",
   "Protection that goes unannounced",
@@ -467,69 +395,15 @@
   "Notre exigence",
   "服务标准"
  ],
- "st.title": [
-  "La calidad está en los detalles",
-  "Quality lives in the details",
-  "A qualidade está nos detalhes",
-  "La qualité est dans le détail",
-  "品质见于细节"
- ],
- "q1.t": [
-  "Puntualidad",
-  "Punctuality",
-  "Pontualidade",
-  "Ponctualité",
-  "准时"
- ],
- "q1.d": [
-  "El conductor llega antes de la hora acordada y conoce la ruta antes de iniciar.",
-  "Your chauffeur arrives early and knows the route before setting off.",
-  "O motorista chega antes do horário e conhece a rota antes de partir.",
-  "Le chauffeur arrive en avance et connaît l’itinéraire avant de partir.",
-  "司机提前到达，出发前已熟悉路线。"
- ],
- "q2.t": [
-  "Discreción",
-  "Discretion",
-  "Discrição",
-  "Discrétion",
-  "私密"
- ],
- "q2.d": [
-  "Lo que se conversa a bordo se queda a bordo. Su agenda no se comparte.",
-  "What is said on board stays on board. Your schedule is never shared.",
-  "O que se conversa a bordo fica a bordo. Sua agenda não é compartilhada.",
-  "Ce qui se dit à bord reste à bord. Votre agenda n’est jamais communiqué.",
-  "车内谈话绝不外传，您的行程不会被分享。"
- ],
- "q3.t": [
-  "Presentación",
-  "Presentation",
-  "Apresentação",
-  "Présentation",
-  "形象"
- ],
- "q3.d": [
-  "Vehículos impecables y conductores con presentación ejecutiva y trato cordial.",
-  "Immaculate vehicles and well-presented, courteous chauffeurs.",
-  "Veículos impecáveis e motoristas bem apresentados e cordiais.",
-  "Véhicules impeccables et chauffeurs soignés et courtois.",
-  "车辆整洁如新，司机着装得体、待人有礼。"
- ],
- "q4.t": [
-  "Respaldo",
-  "Support",
-  "Suporte",
-  "Accompagnement",
-  "保障"
- ],
- "q4.d": [
-  "Un equipo comercial y operativo disponible para ajustar cambios sobre la marcha.",
-  "A sales and operations team ready to handle changes on the go.",
-  "Uma equipe comercial e operacional pronta para ajustar mudanças.",
-  "Une équipe commerciale et opérationnelle prête à gérer les imprévus.",
-  "商务与运营团队随时协调行程变更。"
- ],
+ "st.title": ["Nuestros pilares", "Our pillars", "Nossos pilares", "Nos piliers", "我们的支柱"],
+ "q1.t": ["Confianza y seguridad", "Trust and safety", "Confiança e segurança", "Confiance et sécurité", "信赖与安全"],
+ "q1.d": ["Tranquilidad y respaldo en cada servicio.", "Peace of mind and support on every journey.", "Tranquilidade e respaldo em cada serviço.", "Sérénité et soutien à chaque trajet.", "每一次服务都安心可靠。"],
+ "q2.t": ["Puntualidad y precisión", "Punctuality and precision", "Pontualidade e precisão", "Ponctualité et précision", "准时与精准"],
+ "q2.d": ["Respeto por el tiempo y cumplimiento en cada recorrido.", "Respect for your time on every journey.", "Respeito pelo tempo e cumprimento em cada percurso.", "Le respect de votre temps à chaque trajet.", "珍视时间，每段行程如约而行。"],
+ "q3.t": ["Excelencia y profesionalismo", "Excellence and professionalism", "Excelência e profissionalismo", "Excellence et professionnalisme", "卓越与专业"],
+ "q3.d": ["Altos estándares de calidad y atención al detalle.", "High quality standards and attention to detail.", "Altos padrões de qualidade e atenção aos detalhes.", "Des standards élevés et le souci du détail.", "高品质标准，注重细节。"],
+ "q4.t": ["Discreción y privacidad", "Discretion and privacy", "Discrição e privacidade", "Discrétion et confidentialité", "谨慎与隐私"],
+ "q4.d": ["Respeto absoluto por la privacidad de nuestros clientes.", "Absolute respect for our clients’ privacy.", "Respeito absoluto pela privacidade dos clientes.", "Un respect absolu de la vie privée de nos clients.", "绝对尊重客户隐私。"],
  "co.eye": [
   "Empresas y aliados",
   "Companies and partners",
