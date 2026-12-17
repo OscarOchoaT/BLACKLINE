@@ -5,7 +5,7 @@ import { FLEET, getT } from "@/lib/site";
 
 export default function Showcase({ lang }) {
   const t = getT(lang);
-  const [id, setId] = useState("suv");
+  const [id, setId] = useState("tahoe");
   const car = FLEET.find(c => c.id === id);
   return (
     <section className="show">
@@ -25,7 +25,7 @@ export default function Showcase({ lang }) {
         <div className="show-info">
           <div>
             <h3>{t(`car.${car.id}`)}</h3>
-            <p className="fine">{car.model} {t("similar")}</p>
+            <p className="fine">{t(`cat.${car.cat}`)}</p>
           </div>
           <div className="specs">
             <div><b>{car.pax}</b><span>{t("sp.pax")}</span></div>

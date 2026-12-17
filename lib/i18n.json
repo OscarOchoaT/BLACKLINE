@@ -1,11 +1,38 @@
 {
+ "car.corolla": ["Toyota Corolla", "Toyota Corolla", "Toyota Corolla", "Toyota Corolla", "Toyota Corolla"],
+ "car.corolla.d": ["Comodidad y discreción para traslados dentro de la ciudad.", "Comfort and discretion for city transfers.", "Conforto e discrição para traslados na cidade.", "Confort et discrétion pour les trajets en ville.", "舒适低调，适合市内接送。"],
+ "car.clasec": ["Mercedes-Benz Clase C", "Mercedes-Benz C-Class", "Mercedes-Benz Classe C", "Mercedes-Benz Classe C", "奔驰C级"],
+ "car.clasec.d": ["Traslados y reuniones con la sobriedad de siempre.", "Understated elegance for transfers and meetings.", "Sobriedade para traslados e reuniões.", "La sobriété idéale pour transferts et rendez-vous.", "适合接送与商务会晤，低调得体。"],
+ "car.duster": ["Renault Duster", "Renault Duster", "Renault Duster", "Renault Duster", "Renault Duster"],
+ "car.duster.d": ["Una SUV práctica para la agenda diaria.", "A practical SUV for the daily agenda.", "Um SUV prático para a agenda diária.", "Un SUV pratique pour l’agenda quotidien.", "实用SUV，适合日常行程。"],
+ "car.prado": ["Toyota Prado blindada", "Armoured Toyota Prado", "Toyota Prado blindado", "Toyota Prado blindé", "防弹丰田普拉多"],
+ "car.prado.d": ["Protección con apariencia discreta para la agenda diaria.", "Protection with a discreet appearance for your daily agenda.", "Proteção com aparência discreta para a agenda diária.", "Une protection à l’allure discrète pour l’agenda quotidien.", "外观低调的防护座驾，适合日常行程。"],
+ "car.lexus": ["Lexus GX", "Lexus GX", "Lexus GX", "Lexus GX", "Lexus GX"],
+ "car.lexus.d": ["Amplitud, presencia y confort dentro y fuera de la ciudad.", "Space, presence and comfort in and out of the city.", "Espaço, presença e conforto dentro e fora da cidade.", "Espace, prestance et confort en ville comme au-dehors.", "空间宽敞、气场十足，城内城外皆舒适。"],
+ "car.tahoe": ["Chevrolet Tahoe", "Chevrolet Tahoe", "Chevrolet Tahoe", "Chevrolet Tahoe", "Chevrolet Tahoe"],
+ "car.tahoe.d": ["Para equipos pequeños que viajan con equipaje.", "For small teams travelling with luggage.", "Para pequenas equipes que viajam com bagagem.", "Pour les petites équipes avec bagages.", "适合携带行李的小型团队。"],
+ "car.h1": ["Hyundai H1", "Hyundai H1", "Hyundai H1", "Hyundai H1", "Hyundai H1"],
+ "car.h1.d": ["Grupos y familias con espacio para todos.", "Room for everyone, for groups and families.", "Espaço para todos, para grupos e famílias.", "De la place pour tous, groupes et familles.", "团体与家庭出行，空间充足。"],
+ "car.vclass": ["Mercedes-Benz Clase V", "Mercedes-Benz V-Class", "Mercedes-Benz Classe V", "Mercedes-Benz Classe V", "奔驰V级"],
+ "car.vclass.d": ["Una sala de reuniones en movimiento.", "A meeting room on the move.", "Uma sala de reuniões em movimento.", "Une salle de réunion en mouvement.", "移动中的会议室。"],
+ "car.sprinter": ["Mercedes-Benz Sprinter", "Mercedes-Benz Sprinter", "Mercedes-Benz Sprinter", "Mercedes-Benz Sprinter", "Mercedes-Benz Sprinter"],
+ "car.sprinter.d": ["Delegaciones y grupos, sin dividir al equipo.", "Delegations and groups, travelling together.", "Delegações e grupos, sem dividir a equipe.", "Délégations et groupes, sans séparer l’équipe.", "代表团与团体出行，无需分车。"],
+ "car.sprinterw": ["Mercedes-Benz Sprinter blanca", "Mercedes-Benz Sprinter, white", "Mercedes-Benz Sprinter branca", "Mercedes-Benz Sprinter blanche", "奔驰 Sprinter（白色）"],
+ "car.sprinterw.d": ["Eventos, producciones y traslados de grupo.", "Events, productions and group transfers.", "Eventos, produções e traslados em grupo.", "Événements, productions et transferts de groupe.", "适合活动、拍摄团队与团体接送。"],
+ "cat.sedan": ["Sedán ejecutivo", "Executive sedan", "Sedã executivo", "Berline d’affaires", "行政轿车"],
+ "cat.suv": ["SUV", "SUV", "SUV", "SUV", "SUV"],
+ "cat.suvArm": ["SUV blindada", "Armoured SUV", "SUV blindado", "SUV blindé", "防弹SUV"],
+ "cat.suvL": ["SUV gran formato", "Full-size SUV", "SUV de grande porte", "Grand SUV", "大型SUV"],
+ "cat.van": ["Van ejecutiva", "Executive van", "Van executiva", "Van d’affaires", "商务车"],
+ "cat.vanL": ["Van para grupos", "Group van", "Van para grupos", "Van pour groupes", "团体商务车"],
  "meta.title": [
-  "Black Line Group | Transporte ejecutivo y privado en Bogotá",
-  "Black Line Group | Executive chauffeur service in Bogotá",
-  "Black Line Group | Transporte executivo e privado em Bogotá",
-  "Black Line Group | Chauffeur privé et transport d’affaires à Bogotá",
-  "Black Line Group | 波哥大高端商务专车服务"
+  "BLACKLINE Group | Transporte ejecutivo y privado en Bogotá",
+  "BLACKLINE Group | Executive chauffeur service in Bogotá",
+  "BLACKLINE Group | Transporte executivo e privado em Bogotá",
+  "BLACKLINE Group | Chauffeur privé et transport d’affaires à Bogotá",
+  "BLACKLINE Group | 波哥大高端商务专车服务"
  ],
+ "nav.menu": ["Menú", "Menu", "Menu", "Menu", "菜单"],
  "nav.services": [
   "Servicios",
   "Services",
@@ -203,11 +230,11 @@
   "是"
  ],
  "wa.hello": [
-  "Hola Black Line Group, quiero solicitar una cotización.",
-  "Hello Black Line Group, I would like to request a quote.",
-  "Olá Black Line Group, gostaria de solicitar uma cotação.",
-  "Bonjour Black Line Group, je souhaite demander un devis.",
-  "您好 Black Line Group，我想获取报价。"
+  "Hola BLACKLINE Group, quiero solicitar una cotización.",
+  "Hello BLACKLINE Group, I would like to request a quote.",
+  "Olá BLACKLINE Group, gostaria de solicitar uma cotação.",
+  "Bonjour BLACKLINE Group, je souhaite demander un devis.",
+  "您好 BLACKLINE Group，我想获取报价。"
  ],
  "intro.big": [
   "Cada trayecto se planea, se confirma y se ejecuta con la precisión que exige una agenda importante.",
@@ -217,11 +244,11 @@
   "每一段行程都经过周密规划与确认，以重要日程所需的精准度执行。"
  ],
  "intro.a": [
-  "Black Line Group presta soluciones de transporte para ejecutivos, delegaciones, hoteles, agencias, operadores internacionales, artistas y clientes privados.",
-  "Black Line Group provides transport solutions for executives, delegations, hotels, agencies, international operators, artists and private clients.",
-  "A Black Line Group oferece soluções de transporte para executivos, delegações, hotéis, agências, operadores internacionais, artistas e clientes particulares.",
-  "Black Line Group propose des solutions de transport aux dirigeants, délégations, hôtels, agences, voyagistes internationaux, artistes et particuliers.",
-  "Black Line Group 为企业高管、代表团、酒店、旅行社、国际运营商、艺人及私人客户提供出行解决方案。"
+  "BLACKLINE Group presta soluciones de transporte para ejecutivos, delegaciones, hoteles, agencias, operadores internacionales, artistas y clientes privados.",
+  "BLACKLINE Group provides transport solutions for executives, delegations, hotels, agencies, international operators, artists and private clients.",
+  "A BLACKLINE Group oferece soluções de transporte para executivos, delegações, hotéis, agências, operadores internacionais, artistas e clientes particulares.",
+  "BLACKLINE Group propose des solutions de transport aux dirigeants, délégations, hôtels, agences, voyagistes internationaux, artistes et particuliers.",
+  "BLACKLINE Group 为企业高管、代表团、酒店、旅行社、国际运营商、艺人及私人客户提供出行解决方案。"
  ],
  "intro.b": [
   "Un solo equipo coordina vehículo, conductor e itinerario, para que usted solo tenga que ocuparse de llegar.",
@@ -390,76 +417,6 @@
   "Malas",
   "Bagages",
   "行李"
- ],
- "car.sedan": [
-  "Sedán ejecutivo",
-  "Executive sedan",
-  "Sedã executivo",
-  "Berline d’affaires",
-  "商务轿车"
- ],
- "car.sedan.d": [
-  "Traslados y reuniones con la sobriedad de siempre.",
-  "Understated elegance for transfers and meetings.",
-  "Sobriedade para traslados e reuniões.",
-  "La sobriété idéale pour transferts et rendez-vous.",
-  "适合接送与商务会晤，低调得体。"
- ],
- "car.suv": [
-  "SUV premium",
-  "Premium SUV",
-  "SUV premium",
-  "SUV premium",
-  "豪华 SUV"
- ],
- "car.suv.d": [
-  "Amplitud, presencia y confort dentro y fuera de la ciudad.",
-  "Space, presence and comfort in and beyond the city.",
-  "Espaço, presença e conforto dentro e fora da cidade.",
-  "Espace, prestance et confort, en ville comme au-delà.",
-  "宽敞气派，市内外出行同样舒适。"
- ],
- "car.suburb": [
-  "SUV gran formato",
-  "Full-size SUV",
-  "SUV de grande porte",
-  "Grand SUV",
-  "大型 SUV"
- ],
- "car.suburb.d": [
-  "Para equipos pequeños que viajan con equipaje.",
-  "For small teams travelling with luggage.",
-  "Para pequenas equipes com bagagem.",
-  "Pour les petites équipes avec bagages.",
-  "适合携带行李的小型团队。"
- ],
- "car.suvarm": [
-  "SUV blindada",
-  "Armored SUV",
-  "SUV blindado",
-  "SUV blindé",
-  "防弹 SUV"
- ],
- "car.suvarm.d": [
-  "Protección con apariencia discreta para la agenda diaria.",
-  "Discreet-looking protection for the daily schedule.",
-  "Proteção com aparência discreta para o dia a dia.",
-  "Une protection discrète pour l’agenda quotidien.",
-  "外观低调的防护，适合日常行程。"
- ],
- "car.van": [
-  "Van ejecutiva",
-  "Executive van",
-  "Van executiva",
-  "Van d’affaires",
-  "商务厢车"
- ],
- "car.van.d": [
-  "Delegaciones y grupos, sin dividir al equipo.",
-  "Delegations and groups, travelling together.",
-  "Delegações e grupos, sem dividir a equipe.",
-  "Délégations et groupes, réunis à bord.",
-  "代表团及团体同车出行。"
  ],
  "ar.title": [
   "Protección que no se anuncia",
@@ -952,11 +909,11 @@
   "数据处理"
  ],
  "pv.1": [
-  "Los datos del formulario se usan únicamente para atender su solicitud. El sitio no los almacena: se envían a Black Line Group a través de WhatsApp cuando usted pulsa enviar.",
-  "Form data is used only to handle your request. This website does not store it: it is sent to Black Line Group via WhatsApp when you press send.",
-  "Os dados do formulário são usados apenas para atender sua solicitação. O site não os armazena: são enviados à Black Line Group pelo WhatsApp quando você envia.",
-  "Les données du formulaire servent uniquement à traiter votre demande. Le site ne les conserve pas : elles sont transmises à Black Line Group via WhatsApp lorsque vous envoyez.",
-  "表单数据仅用于处理您的请求。本网站不存储数据，仅在您点击发送时通过 WhatsApp 发送给 Black Line Group。"
+  "Los datos del formulario se usan únicamente para atender su solicitud. El sitio no los almacena: se envían a BLACKLINE Group a través de WhatsApp cuando usted pulsa enviar.",
+  "Form data is used only to handle your request. This website does not store it: it is sent to BLACKLINE Group via WhatsApp when you press send.",
+  "Os dados do formulário são usados apenas para atender sua solicitação. O site não os armazena: são enviados à BLACKLINE Group pelo WhatsApp quando você envia.",
+  "Les données du formulaire servent uniquement à traiter votre demande. Le site ne les conserve pas : elles sont transmises à BLACKLINE Group via WhatsApp lorsque vous envoyez.",
+  "表单数据仅用于处理您的请求。本网站不存储数据，仅在您点击发送时通过 WhatsApp 发送给 BLACKLINE Group。"
  ],
  "pv.2": [
   "Conforme a la Ley 1581 de 2012 de Colombia, puede solicitar la consulta, corrección o eliminación de sus datos escribiendo a nuestro WhatsApp.",
@@ -966,7 +923,7 @@
   "依据哥伦比亚 2012 年第 1581 号法律，您可通过 WhatsApp 申请查询、更正或删除您的数据。"
  ],
  "cr.note": [
-  "Imágenes de referencia, editadas (color, fondo y placas).",
+  "Imágenes de referencia, con el fondo editado.",
   "Reference images, edited (colour, background and plates).",
   "Imagens de referência, editadas (cor, fundo e placas).",
   "Photos non contractuelles, retouchées (couleurs, fond et plaques).",

@@ -7,10 +7,10 @@ export default function Footer({ lang }) {
     <>
       <footer>
         <div className="wrap">
-          <img src="/img/logo.png" alt="Black Line Group" className="foot-logo" />
+          <img src="/img/logo.png" alt="BLACKLINE Group" className="foot-logo" />
           <p>{t("ft.line")}</p>
           <p><a href={`https://wa.me/${WHATSAPP}`} target="_blank" rel="noopener">{PHONE}</a> · <a href={`https://www.instagram.com/${INSTAGRAM}/`} target="_blank" rel="noopener">@{INSTAGRAM}</a></p>
-          <p className="fine">© {new Date().getFullYear()} Black Line Group · Bogotá, Colombia · <Link href={`/${lang}/privacidad/`}>{t("pv.title")}</Link> · <Link href={`/${lang}/creditos/`}>{t("ft.credits")}</Link></p>
+          <p className="fine">© {new Date().getFullYear()} BLACKLINE Group · Bogotá, Colombia · <Link href={`/${lang}/privacidad/`}>{t("pv.title")}</Link> · <Link href={`/${lang}/creditos/`}>{t("ft.credits")}</Link></p>
         </div>
       </footer>
       <div className="dock">

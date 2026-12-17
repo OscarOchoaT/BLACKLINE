@@ -22,7 +22,7 @@ export default async function Vehicle({ params }) {
           <div>
             <Link className="eyebrow" href={`/${lang}/flota/`}>← {t("all.fleet")}</Link>
             <h1>{t(`car.${car.id}`)}</h1>
-            <p className="fine">{car.model} {t("similar")} · {t(car.arm ? "tag.arm" : "tag.std")}</p>
+            <p className="fine">{t(`cat.${car.cat}`)} · {t(car.arm ? "tag.arm" : "tag.std")}</p>
             <p>{t(`car.${car.id}.d`)}</p>
             <div className="specs">
               <div><b>{car.pax}</b><span>{t("sp.pax")}</span></div>

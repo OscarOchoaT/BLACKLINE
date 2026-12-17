@@ -19,6 +19,13 @@ export default function Header({ lang }) {
     return () => window.removeEventListener("scroll", on);
   }, []);
   useEffect(() => setOpen(false), [path]);
+  useEffect(() => {
+    if (!open) return;
+    const esc = e => e.key === "Escape" && setOpen(false);
+    document.body.style.overflow = "hidden";
+    window.addEventListener("keydown", esc);
+    return () => { document.body.style.overflow = ""; window.removeEventListener("keydown", esc); };
+  }, [open]);
 
   const change = l => {
     try { localStorage.setItem("lang", l); } catch {}
@@ -27,9 +34,10 @@ export default function Header({ lang }) {
 
   return (
     <header className={`top${solid ? " solid" : ""}${open ? " open" : ""}`}>
-      <Link className="brand" href={`/${lang}/`} aria-label="Black Line Group">
+      <button id="burger" aria-expanded={open} aria-controls="nav" onClick={() => setOpen(!open)}><i aria-hidden="true" /><span>{t("nav.menu")}</span></button>
+      <Link className="brand" href={`/${lang}/`} aria-label="BLACKLINE Group">
         <img className="brand-mark" src="/img/mark.png" alt="" />
-        <span className="brand-text"><img src="/img/wordmark.png" alt="Black Line" /><img src="/img/group.png" alt="Group" /></span>
+        <span className="brand-text"><img src="/img/wordmark.png" alt="BLACKLINE" /><img src="/img/group.png" alt="Group" /></span>
       </Link>
       <nav id="nav" aria-label="Principal">
         {NAV.map(([href, key]) => (
@@ -41,7 +49,6 @@ export default function Header({ lang }) {
           {LANGS.map(l => <option key={l} value={l}>{LANG_LABEL[l]}</option>)}
         </select>
         <Link className="btn btn-line small" href={`/${lang}/contacto/`}>{t("cta.quote")}</Link>
-        <button id="burger" aria-label="Menú" aria-expanded={open} aria-controls="nav" onClick={() => setOpen(!open)}><i /><i /></button>
       </div>
     </header>
   );

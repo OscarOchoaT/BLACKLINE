@@ -11,7 +11,7 @@ export default function CarCard({ car, lang }) {
       </figure>
       <div className="car-body">
         <h3><Link href={href}>{name}</Link></h3>
-        <p className="model">{car.model} {t("similar")}</p>
+        <p className="model">{t(`cat.${car.cat}`)}</p>
         <p className="desc">{t(`car.${car.id}.d`)}</p>
         <div className="specs">
           <div><b>{car.pax}</b><span>{t("sp.pax")}</span></div>

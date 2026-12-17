@@ -1,4 +1,4 @@
-# Black Line Group — sitio web
+# BLACKLINE Group — sitio web
 
     npm install
     npm run dev       # desarrollo en http://localhost:3000

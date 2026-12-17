@@ -24,6 +24,9 @@ export default async function Home({ params }) {
             <Link className="btn btn-line" href={`/${lang}/flota/`}>{t("cta.fleet")}</Link>
           </div>
         </div>
+      </section>
+
+      <div className="quick">
         {/* GET nativo: la página de contacto lee estos valores de la URL */}
         <form className="quickbar wrap" action={`/${lang}/contacto/`}>
           <label><span>{t("f.service")}</span>
@@ -32,7 +35,7 @@ export default async function Home({ params }) {
           <label><span>{t("f.pickup")}</span><input name="pickup" placeholder={t("f.pickup.ph")} /></label>
           <button className="btn btn-solid" type="submit">{t("cta.continue")}</button>
         </form>
-      </section>
+      </div>
 
       <section className="statement light">
         <div className="wrap">
