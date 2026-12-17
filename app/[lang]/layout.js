@@ -2,6 +2,7 @@ import { Outfit } from "next/font/google";
 import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Splash from "@/components/Splash";
 import { LANGS, SITE_URL, htmlLang } from "@/lib/site";
 import "../globals.css";
 
@@ -16,8 +17,9 @@ export default async function Layout({ children, params }) {
   const { lang } = await params;
   if (!LANGS.includes(lang)) notFound();
   return (
-    <html lang={htmlLang(lang)} className={outfit.variable} data-scroll-behavior="smooth">
+    <html lang={htmlLang(lang)} className={outfit.variable} data-scroll-behavior="smooth" suppressHydrationWarning>
       <body>
+        <Splash />
         <Header lang={lang} />
         <main>{children}</main>
         <Footer lang={lang} />
