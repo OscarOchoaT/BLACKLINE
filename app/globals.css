@@ -295,16 +295,14 @@ a.eyebrow::after{display:none}
 .splash-word{width:min(420px,76vw)}
 .splash-group{width:min(116px,22vw);opacity:.85}
 .splash-line{top:var(--floor);height:1px;background:linear-gradient(90deg,transparent,#fff 25%,#fff 75%,transparent);animation:splash-fade .4s 3.45s forwards}
-.splash .splash-car{z-index:2;left:var(--x);width:var(--cw);top:calc(var(--floor) - var(--cw) * .2778);fill:#000;overflow:visible;filter:blur(.7px)}
-.splash-car .glass{fill:#07090e;stroke:rgba(196,212,240,.42);stroke-width:4;stroke-linejoin:round}
-.splash-car .mirror{stroke:rgba(196,212,240,.3);stroke-width:3}
-.splash-car .chrome{fill:none;stroke:rgba(196,212,240,.34);stroke-width:4;stroke-linecap:round}
-.splash-car .tail{fill:none;stroke:rgba(200,50,60,.4);stroke-width:5;stroke-linecap:round}
-.splash-car .rim{fill:none;stroke:rgba(170,192,235,.45);stroke-width:5}
-.splash-car .spoke{fill:none;stroke:rgba(170,192,235,.42);stroke-width:7}
-.splash-car .hub{fill:#000;stroke:rgba(170,192,235,.55);stroke-width:5}
+.splash .splash-car{z-index:2;left:var(--x);width:var(--cw);top:calc(var(--floor) - var(--cw) * .2772);-webkit-box-reflect:below -2px linear-gradient(transparent 72%,rgba(0,0,0,.28))}
+.splash-car img{width:100%;max-width:none}
+/* posición de cada llanta sobre la foto (en % del carro) */
+.splash-car .wheel{position:absolute;width:12.87%;top:53.6%}
+.splash-car .wheel.rear{left:13.2%}
+.splash-car .wheel.front{left:74.8%}
 /* giran al mismo ritmo que avanza el carro */
-.splash-car .wheel{transform-box:fill-box;transform-origin:center;animation:splash-spin 2.5s .3s cubic-bezier(.34,.14,.66,.86) both}
+.splash-car .wheel{animation:splash-spin 2.5s .3s cubic-bezier(.34,.14,.66,.86) both}
 @keyframes splash-spin{to{rotate:900deg}}
 @keyframes splash-drive{from{--x:calc(var(--cw) * -1)}to{--x:100vw}}
 @keyframes splash-in{from{opacity:0}}
